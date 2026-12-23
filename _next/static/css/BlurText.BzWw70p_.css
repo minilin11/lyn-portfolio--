@@ -1,0 +1,1 @@
+.blur-text__segment{will-change:transform, filter, opacity;display:inline-block}.blur-text__segment--highlight{color:#0000;-webkit-text-stroke:1.5px var(--hero-red,#ff3528)}@media (prefers-reduced-motion:reduce){.blur-text__segment{filter:none!important;opacity:1!important;transform:none!important}}

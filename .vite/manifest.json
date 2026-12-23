@@ -1,0 +1,396 @@
+{
+  "_Icon-4JDEC26Z.js": {
+    "file": "_next/static/chunks/Icon-4JDEC26Z.js",
+    "name": "Icon",
+    "imports": [
+      "_rolldown-runtime-C60lm6uB.js",
+      "_framework-D_rUT4EX.js"
+    ]
+  },
+  "_Mesh-CICy7k1m.js": {
+    "file": "_next/static/chunks/Mesh-CICy7k1m.js",
+    "name": "Mesh"
+  },
+  "_ScrollTrigger-Bzel3pyo.js": {
+    "file": "_next/static/chunks/ScrollTrigger-Bzel3pyo.js",
+    "name": "ScrollTrigger"
+  },
+  "_Triangle-DoPsSSNw.js": {
+    "file": "_next/static/chunks/Triangle-DoPsSSNw.js",
+    "name": "Triangle",
+    "imports": [
+      "_Mesh-CICy7k1m.js"
+    ]
+  },
+  "_framework-D_rUT4EX.js": {
+    "file": "_next/static/chunks/framework-D_rUT4EX.js",
+    "name": "framework",
+    "imports": [
+      "_rolldown-runtime-C60lm6uB.js"
+    ]
+  },
+  "_gsap-DLwRL_fO.js": {
+    "file": "_next/static/chunks/gsap-DLwRL_fO.js",
+    "name": "gsap"
+  },
+  "_react-D_T0kepl.js": {
+    "file": "_next/static/chunks/react-D_T0kepl.js",
+    "name": "react",
+    "imports": [
+      "_rolldown-runtime-C60lm6uB.js",
+      "_framework-D_rUT4EX.js"
+    ]
+  },
+  "_rolldown-runtime-C60lm6uB.js": {
+    "file": "_next/static/chunks/rolldown-runtime-C60lm6uB.js",
+    "name": "rolldown-runtime"
+  },
+  "components/AccordionGallery.tsx": {
+    "file": "_next/static/chunks/AccordionGallery-DZC4xa3r.js",
+    "name": "AccordionGallery",
+    "src": "components/AccordionGallery.tsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "_rolldown-runtime-C60lm6uB.js",
+      "_gsap-DLwRL_fO.js",
+      "_framework-D_rUT4EX.js"
+    ],
+    "css": [
+      "_next/static/css/AccordionGallery.ClrV43de.css"
+    ]
+  },
+  "components/AnimatedContent.tsx": {
+    "file": "_next/static/chunks/AnimatedContent-U7CKRV9j.js",
+    "name": "AnimatedContent",
+    "src": "components/AnimatedContent.tsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "_rolldown-runtime-C60lm6uB.js",
+      "_gsap-DLwRL_fO.js",
+      "_ScrollTrigger-Bzel3pyo.js",
+      "_framework-D_rUT4EX.js"
+    ]
+  },
+  "components/Aurora.tsx": {
+    "file": "_next/static/chunks/Aurora-Bh3Vu98z.js",
+    "name": "Aurora",
+    "src": "components/Aurora.tsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "_rolldown-runtime-C60lm6uB.js",
+      "_Mesh-CICy7k1m.js",
+      "_Triangle-DoPsSSNw.js",
+      "_framework-D_rUT4EX.js"
+    ],
+    "css": [
+      "_next/static/css/Aurora.nT1JWsME.css"
+    ]
+  },
+  "components/BlurText.tsx": {
+    "file": "_next/static/chunks/BlurText-CNaqggH4.js",
+    "name": "BlurText",
+    "src": "components/BlurText.tsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "_rolldown-runtime-C60lm6uB.js",
+      "_react-D_T0kepl.js",
+      "_framework-D_rUT4EX.js"
+    ],
+    "css": [
+      "_next/static/css/BlurText.BzWw70p_.css"
+    ]
+  },
+  "components/ChromaGrid.tsx": {
+    "file": "_next/static/chunks/ChromaGrid-BNZSoFNy.js",
+    "name": "ChromaGrid",
+    "src": "components/ChromaGrid.tsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "_rolldown-runtime-C60lm6uB.js",
+      "components/SpotlightCard.tsx",
+      "_gsap-DLwRL_fO.js",
+      "_framework-D_rUT4EX.js"
+    ],
+    "css": [
+      "_next/static/css/ChromaGrid.DFeEMPvz.css"
+    ]
+  },
+  "components/DeferredSplashCursor.jsx": {
+    "file": "_next/static/chunks/DeferredSplashCursor-Bkf6Z9If.js",
+    "name": "DeferredSplashCursor",
+    "src": "components/DeferredSplashCursor.jsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "_rolldown-runtime-C60lm6uB.js",
+      "virtual:vinext-app-browser-entry",
+      "_framework-D_rUT4EX.js"
+    ],
+    "dynamicImports": [
+      "components/SplashCursor.jsx"
+    ]
+  },
+  "components/DotField.tsx": {
+    "file": "_next/static/chunks/DotField-BY_Tmp1D.js",
+    "name": "DotField",
+    "src": "components/DotField.tsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "_rolldown-runtime-C60lm6uB.js",
+      "_framework-D_rUT4EX.js"
+    ],
+    "css": [
+      "_next/static/css/DotField.Cq5PtYMt.css"
+    ]
+  },
+  "components/KineticFooter.jsx": {
+    "file": "_next/static/chunks/KineticFooter-B7ycPBqj.js",
+    "name": "KineticFooter",
+    "src": "components/KineticFooter.jsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "_rolldown-runtime-C60lm6uB.js",
+      "virtual:vinext-app-browser-entry",
+      "_framework-D_rUT4EX.js"
+    ],
+    "dynamicImports": [
+      "components/PixelBlast.jsx"
+    ]
+  },
+  "components/LogoLoop.tsx": {
+    "file": "_next/static/chunks/LogoLoop-l2Tr7d8a.js",
+    "name": "LogoLoop",
+    "src": "components/LogoLoop.tsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "_rolldown-runtime-C60lm6uB.js",
+      "_framework-D_rUT4EX.js"
+    ],
+    "css": [
+      "_next/static/css/LogoLoop.CO5iWvLx.css"
+    ]
+  },
+  "components/Particles.tsx": {
+    "file": "_next/static/chunks/Particles-CNz3B88x.js",
+    "name": "Particles",
+    "src": "components/Particles.tsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "_rolldown-runtime-C60lm6uB.js",
+      "_Mesh-CICy7k1m.js",
+      "_framework-D_rUT4EX.js"
+    ],
+    "css": [
+      "_next/static/css/Particles.aYv_BY-V.css"
+    ]
+  },
+  "components/PixelBlast.jsx": {
+    "file": "_next/static/chunks/PixelBlast-BD5PmvDX.js",
+    "name": "PixelBlast",
+    "src": "components/PixelBlast.jsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "_rolldown-runtime-C60lm6uB.js",
+      "_framework-D_rUT4EX.js"
+    ],
+    "css": [
+      "_next/static/css/PixelBlast.Dt47sk6K.css"
+    ]
+  },
+  "components/ProfileCard.tsx": {
+    "file": "_next/static/chunks/ProfileCard-Ct7mriJ4.js",
+    "name": "ProfileCard",
+    "src": "components/ProfileCard.tsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "_rolldown-runtime-C60lm6uB.js",
+      "_framework-D_rUT4EX.js"
+    ],
+    "css": [
+      "_next/static/css/ProfileCard.Clc0UneT.css"
+    ]
+  },
+  "components/ProjectImageLightbox.tsx": {
+    "file": "_next/static/chunks/ProjectImageLightbox-Dw06aDN3.js",
+    "name": "ProjectImageLightbox",
+    "src": "components/ProjectImageLightbox.tsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "_rolldown-runtime-C60lm6uB.js",
+      "_Icon-4JDEC26Z.js",
+      "_framework-D_rUT4EX.js"
+    ]
+  },
+  "components/ScrollFloat.tsx": {
+    "file": "_next/static/chunks/ScrollFloat-DolUIlLo.js",
+    "name": "ScrollFloat",
+    "src": "components/ScrollFloat.tsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "_rolldown-runtime-C60lm6uB.js",
+      "_gsap-DLwRL_fO.js",
+      "_ScrollTrigger-Bzel3pyo.js",
+      "_framework-D_rUT4EX.js"
+    ],
+    "css": [
+      "_next/static/css/ScrollFloat.DQgRsffq.css"
+    ]
+  },
+  "components/Shuffle.tsx": {
+    "file": "_next/static/chunks/Shuffle-DmQc_hkA.js",
+    "name": "Shuffle",
+    "src": "components/Shuffle.tsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "_rolldown-runtime-C60lm6uB.js",
+      "_gsap-DLwRL_fO.js",
+      "_ScrollTrigger-Bzel3pyo.js",
+      "_framework-D_rUT4EX.js"
+    ],
+    "css": [
+      "_next/static/css/Shuffle.DHJZmrWs.css"
+    ]
+  },
+  "components/SiteIntro.jsx": {
+    "file": "_next/static/chunks/SiteIntro-CF5fQ527.js",
+    "name": "SiteIntro",
+    "src": "components/SiteIntro.jsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "_rolldown-runtime-C60lm6uB.js",
+      "_framework-D_rUT4EX.js"
+    ]
+  },
+  "components/SpecularButton.tsx": {
+    "file": "_next/static/chunks/SpecularButton-BWedjRpe.js",
+    "name": "SpecularButton",
+    "src": "components/SpecularButton.tsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "_rolldown-runtime-C60lm6uB.js",
+      "_Mesh-CICy7k1m.js",
+      "_Triangle-DoPsSSNw.js",
+      "_framework-D_rUT4EX.js"
+    ],
+    "css": [
+      "_next/static/css/SpecularButton.CBUZtKbt.css"
+    ]
+  },
+  "components/SplashCursor.jsx": {
+    "file": "_next/static/chunks/SplashCursor-DECy6nY4.js",
+    "name": "SplashCursor",
+    "src": "components/SplashCursor.jsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "_rolldown-runtime-C60lm6uB.js",
+      "_framework-D_rUT4EX.js"
+    ]
+  },
+  "components/SpotlightCard.tsx": {
+    "file": "_next/static/chunks/SpotlightCard-DXZStVaj.js",
+    "name": "SpotlightCard",
+    "src": "components/SpotlightCard.tsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "_rolldown-runtime-C60lm6uB.js",
+      "_framework-D_rUT4EX.js"
+    ],
+    "css": [
+      "_next/static/css/SpotlightCard.B3NUS1P9.css"
+    ]
+  },
+  "components/StrokeText.jsx": {
+    "file": "_next/static/chunks/StrokeText-Chey4ruq.js",
+    "name": "StrokeText",
+    "src": "components/StrokeText.jsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "_rolldown-runtime-C60lm6uB.js",
+      "_gsap-DLwRL_fO.js",
+      "_ScrollTrigger-Bzel3pyo.js",
+      "_framework-D_rUT4EX.js"
+    ],
+    "css": [
+      "_next/static/css/StrokeText.B_OJqwiL.css"
+    ]
+  },
+  "components/TearTicket.jsx": {
+    "file": "_next/static/chunks/TearTicket-CFf53tSI.js",
+    "name": "TearTicket",
+    "src": "components/TearTicket.jsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "_rolldown-runtime-C60lm6uB.js",
+      "_react-D_T0kepl.js",
+      "_framework-D_rUT4EX.js"
+    ],
+    "css": [
+      "_next/static/css/TearTicket.CulXer9H.css"
+    ]
+  },
+  "node_modules/.pnpm/vinext@1.0.0-beta.5_@vitejs_b79f96eac0df69dff29a3f5c3c8024f5/node_modules/vinext/dist/shims/internal/app-route-prefetch-policy.js": {
+    "file": "_next/static/chunks/app-route-prefetch-policy-hTxlJRHX.js",
+    "name": "app-route-prefetch-policy",
+    "src": "node_modules/.pnpm/vinext@1.0.0-beta.5_@vitejs_b79f96eac0df69dff29a3f5c3c8024f5/node_modules/vinext/dist/shims/internal/app-route-prefetch-policy.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "virtual:vinext-app-browser-entry"
+    ]
+  },
+  "node_modules/.pnpm/vinext@1.0.0-beta.5_@vitejs_b79f96eac0df69dff29a3f5c3c8024f5/node_modules/vinext/dist/shims/layout-segment-context.js": {
+    "file": "_next/static/chunks/layout-segment-context-SvNe9rB8.js",
+    "name": "layout-segment-context",
+    "src": "node_modules/.pnpm/vinext@1.0.0-beta.5_@vitejs_b79f96eac0df69dff29a3f5c3c8024f5/node_modules/vinext/dist/shims/layout-segment-context.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "_rolldown-runtime-C60lm6uB.js",
+      "virtual:vinext-app-browser-entry",
+      "_framework-D_rUT4EX.js"
+    ]
+  },
+  "node_modules/.pnpm/vinext@1.0.0-beta.5_@vitejs_b79f96eac0df69dff29a3f5c3c8024f5/node_modules/vinext/dist/shims/streamed-icons.js": {
+    "file": "_next/static/chunks/streamed-icons-BQ_Me-J8.js",
+    "name": "streamed-icons",
+    "src": "node_modules/.pnpm/vinext@1.0.0-beta.5_@vitejs_b79f96eac0df69dff29a3f5c3c8024f5/node_modules/vinext/dist/shims/streamed-icons.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "_rolldown-runtime-C60lm6uB.js",
+      "_framework-D_rUT4EX.js"
+    ]
+  },
+  "virtual:vinext-app-browser-entry": {
+    "file": "_next/static/chunks/index-CWqgzJND.js",
+    "name": "index",
+    "src": "virtual:vinext-app-browser-entry",
+    "isEntry": true,
+    "imports": [
+      "_rolldown-runtime-C60lm6uB.js",
+      "_framework-D_rUT4EX.js"
+    ],
+    "dynamicImports": [
+      "node_modules/.pnpm/vinext@1.0.0-beta.5_@vitejs_b79f96eac0df69dff29a3f5c3c8024f5/node_modules/vinext/dist/shims/internal/app-route-prefetch-policy.js",
+      "_Icon-4JDEC26Z.js",
+      "node_modules/.pnpm/vinext@1.0.0-beta.5_@vitejs_b79f96eac0df69dff29a3f5c3c8024f5/node_modules/vinext/dist/shims/streamed-icons.js",
+      "components/SiteIntro.jsx",
+      "virtual:vinext-app-browser-entry",
+      "components/Particles.tsx",
+      "components/Shuffle.tsx",
+      "components/SpecularButton.tsx",
+      "components/ChromaGrid.tsx",
+      "components/ScrollFloat.tsx",
+      "components/BlurText.tsx",
+      "components/AccordionGallery.tsx",
+      "components/DeferredSplashCursor.jsx",
+      "components/LogoLoop.tsx",
+      "components/SpotlightCard.tsx",
+      "components/AnimatedContent.tsx",
+      "components/KineticFooter.jsx",
+      "node_modules/.pnpm/vinext@1.0.0-beta.5_@vitejs_b79f96eac0df69dff29a3f5c3c8024f5/node_modules/vinext/dist/shims/layout-segment-context.js",
+      "components/ProfileCard.tsx",
+      "components/Aurora.tsx",
+      "components/DotField.tsx",
+      "components/TearTicket.jsx",
+      "components/StrokeText.jsx",
+      "components/ProjectImageLightbox.tsx"
+    ]
+  }
+}
